@@ -1,0 +1,4 @@
+# Optional: only needed when SENTIMENT_BACKEND=transformers
+-r requirements.txt
+transformers>=4.40
+torch>=2.2

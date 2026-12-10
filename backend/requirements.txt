@@ -1,0 +1,14 @@
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29,<1.0
+motor>=3.4,<4.0
+pymongo>=4.7,<5.0
+pydantic>=2.6,<3.0
+python-dotenv>=1.0
+python-multipart>=0.0.9
+PyJWT>=2.8,<3.0
+Authlib>=1.3,<2.0
+joserfc>=1.6.8
+itsdangerous>=2.1
+email-validator>=2.1
+httpx>=0.27,<1.0
+certifi>=2024.2.2

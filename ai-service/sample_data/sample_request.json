@@ -1,0 +1,655 @@
+{
+  "records": [
+    {
+      "id": "r-1000",
+      "text": "Used it for 12 days. The display is bright and sharp.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-05T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1001",
+      "text": "Had it for 7 days. Battery lasts two days, impressive.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-07T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1002",
+      "text": "Tried it for 10 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-06T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1003",
+      "text": "Tried it for 9 days. Worth the price, great value.",
+      "source": "Amazon",
+      "timestamp": "2026-08-08T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1004",
+      "text": "Had it for 72 days. The screen is dim and blurry outdoors.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-07T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1005",
+      "text": "Had it for 50 days. The screen is dim and blurry outdoors.",
+      "source": "Amazon",
+      "timestamp": "2026-08-07T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1006",
+      "text": "Tried it for 90 days. Battery lasts two days, impressive.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-07T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1007",
+      "text": "Owned it for 41 days. Worth the price, great value.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-13T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1008",
+      "text": "Owned it for 70 days. The screen is dim and blurry outdoors.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-15T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1009",
+      "text": "Used it for 18 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-15T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1010",
+      "text": "Tried it for 56 days. Delivery was late and the box was damaged.",
+      "source": "Amazon",
+      "timestamp": "2026-08-16T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1011",
+      "text": "Owned it for 46 days. Worth the price, great value.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-16T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1012",
+      "text": "Used it for 37 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Amazon",
+      "timestamp": "2026-08-14T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1013",
+      "text": "Tried it for 39 days. Delivery was prompt and the packaging was good.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-10T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1014",
+      "text": "Used it for 66 days. The strap is comfortable and sturdy.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-17T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1015",
+      "text": "Had it for 53 days. Delivery was late and the box was damaged.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-23T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1016",
+      "text": "Owned it for 116 days. The display is bright and sharp.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-17T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1017",
+      "text": "Tried it for 48 days. Too expensive for what it offers.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-23T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1018",
+      "text": "Had it for 87 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Amazon",
+      "timestamp": "2026-08-18T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1019",
+      "text": "Owned it for 3 days. Too expensive for what it offers.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-20T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1020",
+      "text": "Owned it for 19 days. Delivery was prompt and the packaging was good.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-28T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1021",
+      "text": "Tried it for 53 days. Worth the price, great value.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-30T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1022",
+      "text": "Used it for 29 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-29T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1023",
+      "text": "Used it for 3 days. Delivery was prompt and the packaging was good.",
+      "source": "Amazon",
+      "timestamp": "2026-08-24T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1024",
+      "text": "Had it for 81 days. Too expensive for what it offers.",
+      "source": "Flipkart",
+      "timestamp": "2026-08-26T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1025",
+      "text": "Owned it for 63 days. Delivery was prompt and the packaging was good.",
+      "source": "Amazon",
+      "timestamp": "2026-08-29T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1026",
+      "text": "Tried it for 64 days. The strap is comfortable and sturdy.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-30T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1027",
+      "text": "Owned it for 97 days. The screen is dim and blurry outdoors.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-08-31T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1028",
+      "text": "Had it for 70 days. The display is bright and sharp.",
+      "source": "Flipkart",
+      "timestamp": "2026-09-06T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1029",
+      "text": "Owned it for 85 days. Worth the price, great value.",
+      "source": "Snapdeal",
+      "timestamp": "2026-09-05T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1030",
+      "text": "Owned it for 101 days. Delivery was prompt and the packaging was good.",
+      "source": "Snapdeal",
+      "timestamp": "2026-09-04T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1031",
+      "text": "Had it for 106 days. The display is bright and sharp.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-05T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1032",
+      "text": "Tried it for 48 days. The screen is dim and blurry outdoors.",
+      "source": "Amazon",
+      "timestamp": "2026-09-05T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1033",
+      "text": "Had it for 91 days. Delivery was prompt and the packaging was good.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-06T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1034",
+      "text": "Owned it for 13 days. Delivery was prompt and the packaging was good.",
+      "source": "Amazon",
+      "timestamp": "2026-09-13T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1035",
+      "text": "Had it for 64 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-08T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1036",
+      "text": "Used it for 109 days. Delivery was prompt and the packaging was good.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-12T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1037",
+      "text": "Had it for 58 days. The display is bright and sharp.",
+      "source": "Amazon",
+      "timestamp": "2026-09-13T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1038",
+      "text": "Used it for 95 days. The strap is comfortable and sturdy.",
+      "source": "Flipkart",
+      "timestamp": "2026-09-13T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1039",
+      "text": "Tried it for 106 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-08T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1040",
+      "text": "Had it for 5 days. Delivery was late and the box was damaged.",
+      "source": "Amazon",
+      "timestamp": "2026-09-19T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1041",
+      "text": "Had it for 108 days. The display is bright and sharp.",
+      "source": "Amazon",
+      "timestamp": "2026-09-18T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1042",
+      "text": "Had it for 100 days. The screen is dim and blurry outdoors.",
+      "source": "Snapdeal",
+      "timestamp": "2026-09-16T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1043",
+      "text": "Used it for 119 days. The strap is comfortable and sturdy.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-18T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1044",
+      "text": "Tried it for 108 days. Worth the price, great value.",
+      "source": "Flipkart",
+      "timestamp": "2026-09-19T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1045",
+      "text": "Tried it for 102 days. Too expensive for what it offers.",
+      "source": "Amazon",
+      "timestamp": "2026-09-18T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1046",
+      "text": "Tried it for 82 days. The screen is dim and blurry outdoors.",
+      "source": "Amazon",
+      "timestamp": "2026-09-20T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1047",
+      "text": "Tried it for 103 days. Worth the price, great value.",
+      "source": "Amazon",
+      "timestamp": "2026-09-23T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1048",
+      "text": "Used it for 67 days. The screen is dim and blurry outdoors.",
+      "source": "Amazon",
+      "timestamp": "2026-09-22T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1049",
+      "text": "Had it for 91 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-27T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1050",
+      "text": "Had it for 92 days. Worth the price, great value.",
+      "source": "Flipkart",
+      "timestamp": "2026-09-25T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1051",
+      "text": "Used it for 53 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Snapdeal",
+      "timestamp": "2026-09-27T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1052",
+      "text": "Had it for 88 days. The display is bright and sharp.",
+      "source": "Amazon",
+      "timestamp": "2026-09-21T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1053",
+      "text": "Owned it for 21 days. The display is bright and sharp.",
+      "source": "Flipkart",
+      "timestamp": "2026-09-27T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1054",
+      "text": "Used it for 53 days. The display is bright and sharp.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-01T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1055",
+      "text": "Tried it for 68 days. The screen is dim and blurry outdoors.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-03T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1056",
+      "text": "Used it for 95 days. The display is bright and sharp.",
+      "source": "Amazon",
+      "timestamp": "2026-10-01T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1057",
+      "text": "Used it for 52 days. Worth the price, great value.",
+      "source": "Snapdeal",
+      "timestamp": "2026-09-30T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1058",
+      "text": "Had it for 115 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Amazon",
+      "timestamp": "2026-10-02T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1059",
+      "text": "Had it for 37 days. Delivery was late and the box was damaged.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-09-30T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1060",
+      "text": "Tried it for 92 days. Delivery was prompt and the packaging was good.",
+      "source": "Amazon",
+      "timestamp": "2026-10-11T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1061",
+      "text": "Had it for 57 days. Battery lasts two days, impressive.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-07T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1062",
+      "text": "Used it for 80 days. Battery lasts two days, impressive.",
+      "source": "Amazon",
+      "timestamp": "2026-10-05T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1063",
+      "text": "Owned it for 73 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-07T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1064",
+      "text": "Had it for 17 days. The screen is dim and blurry outdoors.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-09T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1065",
+      "text": "Owned it for 83 days. The screen is dim and blurry outdoors.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-05T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1066",
+      "text": "Had it for 37 days. The strap is comfortable and sturdy.",
+      "source": "Amazon",
+      "timestamp": "2026-10-07T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1067",
+      "text": "Had it for 68 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-14T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1068",
+      "text": "Tried it for 87 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-10-15T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1069",
+      "text": "Had it for 46 days. Delivery was prompt and the packaging was good.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-16T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1070",
+      "text": "Had it for 4 days. Delivery was prompt and the packaging was good.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-15T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1071",
+      "text": "Tried it for 114 days. The screen is dim and blurry outdoors.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-15T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1072",
+      "text": "Had it for 23 days. Delivery was late and the box was damaged.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-10-17T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1073",
+      "text": "Owned it for 73 days. Delivery was prompt and the packaging was good.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-12T10:00:00+00:00",
+      "rating": 5,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1074",
+      "text": "Had it for 3 days. Delivery was late and the box was damaged.",
+      "source": "Uploaded CSV",
+      "timestamp": "2026-10-19T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1075",
+      "text": "Had it for 34 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Amazon",
+      "timestamp": "2026-10-19T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1076",
+      "text": "Used it for 53 days. Battery drains very quickly and I charge it twice a day.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-21T10:00:00+00:00",
+      "rating": 1,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1077",
+      "text": "Had it for 87 days. The screen is dim and blurry outdoors.",
+      "source": "Snapdeal",
+      "timestamp": "2026-10-21T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1078",
+      "text": "Had it for 8 days. The strap cracked after two months, it feels flimsy.",
+      "source": "Flipkart",
+      "timestamp": "2026-10-24T10:00:00+00:00",
+      "rating": 2,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-1079",
+      "text": "Used it for 108 days. Worth the price, great value.",
+      "source": "Amazon",
+      "timestamp": "2026-10-23T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    },
+    {
+      "id": "r-dup-1",
+      "text": "Used it for 12 days. The display is bright and sharp.",
+      "source": "Snapdeal",
+      "timestamp": "2026-08-05T10:00:00+00:00",
+      "rating": 4,
+      "product_id": "watch-10"
+    }
+  ],
+  "granularity": "week",
+  "max_themes": 4,
+  "min_bucket_size": 5
+}
